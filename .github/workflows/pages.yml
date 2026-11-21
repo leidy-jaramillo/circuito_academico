@@ -35,6 +35,9 @@ jobs:
           node --check app.js
           node --check interviews.js
           node --check questions.js
+          node --check tabs.js
+          node --check collage.js
+          node --check collage-data.js
       - name: Preparar sitio y audios para la web
         run: python3 scripts/build-web.py
       - uses: actions/upload-pages-artifact@v3

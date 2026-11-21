@@ -46,3 +46,7 @@ Presentado por **Leidy Johanna Jaramillo Caicedo**. Las ideas, la organización 
 Documentación de referencia: https://docs.phaser.io/phaser/concepts/textures y https://docs.phaser.io/phaser/concepts/animations
 
 Phaser se distribuye bajo licencia MIT; se conserva la cabecera de licencia de su distribución en vendor/phaser.min.js.
+
+## Semana 2
+
+Incluye pensamiento divergente, tormenta de ideas con video y collage interactivo de ocho analogías. El video MP4 original se conserva mediante Git LFS. La última pestaña se selecciona al abrir la página.

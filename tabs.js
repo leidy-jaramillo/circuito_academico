@@ -6,7 +6,7 @@ function selectWeek(selected, focus = false) {
     tab.tabIndex = active ? 0 : -1;
     document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
   });
-  if (selected.id === 'tab-week-2') {
+  if (selected.id !== 'tab-week-1') {
     document.querySelectorAll('#week-1 audio').forEach(audio => audio.pause());
     if (typeof playing !== 'undefined') { playing = false; renderUI(); }
   } else {
@@ -14,7 +14,7 @@ function selectWeek(selected, focus = false) {
       if (typeof game !== 'undefined') game.scale.refresh();
     });
   }
-  if (focus) selected.focus();
+  if (focus) selected.focus({ preventScroll: true });
 }
 weekTabs.forEach((tab, index) => {
   tab.addEventListener('click', () => selectWeek(tab));
@@ -29,3 +29,6 @@ weekTabs.forEach((tab, index) => {
     selectWeek(weekTabs[target], true);
   });
 });
+
+// The last tab in the document is the newest week.
+if (weekTabs.length) selectWeek(weekTabs[weekTabs.length - 1], true);
