@@ -50,3 +50,7 @@ Phaser se distribuye bajo licencia MIT; se conserva la cabecera de licencia de s
 ## Semana 2
 
 Incluye pensamiento divergente, tormenta de ideas con video y collage interactivo de ocho analogías. El video MP4 original se conserva mediante Git LFS. La última pestaña se selecciona al abrir la página.
+
+## Semana 3: ¿Qué construyo?
+
+Propuesta de La máquina de fabricar profesionales, bosquejos, circuito electrónico, estaciones, botones y desenlaces. Incluye una simulación interactiva con sonido activado por defecto y una reflexión pedagógica. La última semana se abre al cargar la página.

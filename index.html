@@ -5,7 +5,8 @@
 <main class="week-notebook">
  <nav class="week-tabs" role="tablist" aria-label="Semanas del proyecto">
   <button type="button" role="tab" id="tab-week-1" aria-controls="week-1" aria-selected="false" tabindex="-1">Semana 1: El Desafío y el Entorno</button>
-  <button type="button" role="tab" id="tab-week-2" aria-controls="week-2" aria-selected="true" tabindex="0">Semana 2: Ideas múltiples</button>
+  <button type="button" role="tab" id="tab-week-2" aria-controls="week-2" aria-selected="false" tabindex="-1">Semana 2: Ideas múltiples</button>
+  <button type="button" role="tab" id="tab-week-3" aria-controls="week-3" aria-selected="true" tabindex="0">Semana 3: ¿Qué construyo?</button>
  </nav>
  <div id="week-1" class="week-panel" role="tabpanel" aria-labelledby="tab-week-1" hidden>
  <header><a class="brand course-brand" href="./"><span>Asignatura: Educación y pensamiento II (2026-2) MEMTIC GR2<br><small style="display:inline-block">Presentado por Leidy Johanna Jaramillo Caicedo</small></span></a><span class="edition">CORTO INTERACTIVO <b>01</b></span></header>
@@ -65,7 +66,7 @@
   <p>La inteligencia artificial se empleó como apoyo para materializar y presentar la propuesta. La autoría de las ideas, la intención académica y la responsabilidad sobre el contenido final corresponden a Leidy Johanna Jaramillo Caicedo.</p>
  </section>
  </div>
- <div id="week-2" class="week-panel creative-week" role="tabpanel" aria-labelledby="tab-week-2" tabindex="0">
+ <div id="week-2" class="week-panel creative-week" role="tabpanel" aria-labelledby="tab-week-2" tabindex="0" hidden>
   <section class="divergent-intro" style="max-width:1120px;margin:0 auto 28px;text-align:left;color:#30264a">
    <h3 style="font-size:24px;line-height:1.4;margin:0 0 18px">1. Exploración del pensamiento divergente a partir de Edward de Bono</h3>
    <p style="font-size:16px;line-height:1.8;margin:0 0 16px"><strong>Actividad:</strong> Estudio del capítulo 4, <em>El pensamiento lateral: su naturaleza fundamental</em>, del libro <em>El pensamiento lateral</em>, de Edward de Bono.</p>
@@ -159,6 +160,126 @@
 <p><strong>Valor pedagógico:</strong> las analogías forzadas permiten romper asociaciones habituales, cuestionar significados establecidos y construir interpretaciones inesperadas. En mi práctica docente, representan una oportunidad para que los estudiantes exploren problemas desde perspectivas que no surgirían mediante el razonamiento convencional.</p>
   </section>
  </div>
+ <div id="week-3" class="week-panel construction-week" role="tabpanel" aria-labelledby="tab-week-3" tabindex="0">
+  <div class="machine-layout">
+  <article class="machine-proposal" aria-labelledby="machine-title">
+   <h2 id="machine-title">La ingeniería del sinsentido: La máquina de fabricar profesionales</h2>
+   <p class="machine-tagline"><em>Introduzca un estudiante. Retire un profesional. El aprendizaje es opcional.</em></p>
+   <p>Como resultado de los ejercicios de pensamiento divergente, la tormenta de ideas extrema y las analogías forzadas desarrolladas en las semanas anteriores, propongo la construcción de una obra física e interactiva que representa, de manera satírica, la formación universitaria como un proceso de producción industrial.</p>
+   <p>La obra consiste en una máquina de estética retroindustrial, construida principalmente en cartón e integrada con componentes electrónicos controlados mediante un ESP32. Su estructura incorpora una banda transportadora, mecanismos visibles, luces de colores, pulsadores, una pantalla OLED y señales sonoras.</p>
+   <p>El visitante deberá introducir una figura LEGO que representa a un estudiante y activar la máquina. Durante el recorrido, el estudiante atravesará cuatro estaciones: normalización, procesamiento académico, evaluación y certificación. Cada estación representa una etapa del proceso educativo llevada al absurdo, en la que la estandarización, la inteligencia artificial y el cumplimiento de requisitos administrativos sustituyen progresivamente el protagonismo del estudiante en su propio aprendizaje.</p>
+   <p>Sin embargo, el visitante tendrá la posibilidad de intervenir en el proceso mediante botones que representan acciones fundamentales de la educación: cuestionar el sistema, equivocarse y aprender. Paradójicamente, cada una de estas acciones será interpretada por la máquina como un error que amenaza su funcionamiento.</p>
+   <p>La obra contempla dos desenlaces. En el primero, la máquina completa exitosamente su proceso de producción, descarta al estudiante y entrega únicamente un diploma. En el segundo, cuando el visitante ha cuestionado, se ha equivocado y ha decidido aprender, la máquina experimenta un fallo irrecuperable, interrumpe la producción y conserva al estudiante, mostrando el siguiente mensaje:</p>
+   <p class="machine-message"><strong>«La máquina ha fallado. La educación ha comenzado».</strong></p>
+   <p>A través de esta experiencia, busco cuestionar la confusión entre el cumplimiento académico y el aprendizaje significativo, así como provocar una reflexión sobre el propósito de formar profesionales en un contexto en el que la inteligencia artificial puede asumir gran parte de las actividades tradicionalmente utilizadas como evidencias de aprendizaje.</p>
+   <p>La obra no pretende rechazar la inteligencia artificial, sino cuestionar las estructuras educativas que pueden convertirla en un sustituto del pensamiento humano, en lugar de aprovecharla como una herramienta para potenciarlo.</p>
+   <p>En esta primera fase se desarrollará el bosquejo físico de la máquina, el diseño de su circuito electrónico y la lógica de funcionamiento, como punto de partida para la posterior construcción del artefacto.</p>
+  </article>
+   <div class="machine-visuals">
+   <figure class="machine-sketch">
+    <a href="assets/bosquejo-maquina.svg" target="_blank" rel="noopener" aria-label="Abrir bosquejo de la máquina a tamaño completo"><img src="assets/bosquejo-maquina.svg" alt="Bosquejo frontal de la máquina de fabricar profesionales, con banda transportadora, cuatro estaciones, pantalla y botones de intervención"></a>
+    <figcaption>Bosquejo conceptual de la máquina. Pulsa la imagen para ampliarla.</figcaption>
+   </figure>
+   <section class="processing-stations" aria-labelledby="stations-title">
+    <h2 id="stations-title">Estaciones de procesamiento</h2>
+    <div class="stations-table-wrap" role="region" aria-label="Tabla de estaciones de procesamiento" tabindex="0">
+     <table>
+      <thead><tr><th scope="col">Estación</th><th scope="col">Mensaje de la pantalla OLED</th><th scope="col">Botón de intervención</th></tr></thead>
+      <tbody>
+       <tr><th scope="row"><span class="station-dot station-red" aria-hidden="true"></span>Normalización</th><td>Eliminando diferencias. Ajustando estudiante al perfil estándar.</td><td>Cuestionar el sistema</td></tr>
+       <tr><th scope="row"><span class="station-dot station-yellow" aria-hidden="true"></span>Procesamiento académico</th><td>IA resolviendo talleres, proyectos y actividades.</td><td>Equivocarse</td></tr>
+       <tr><th scope="row"><span class="station-dot station-blue" aria-hidden="true"></span>Evaluación</th><td>IA evaluando los productos generados por IA.</td><td>Aprender</td></tr>
+       <tr><th scope="row"><span class="station-dot station-green" aria-hidden="true"></span>Certificación</th><td>Verificando requisitos administrativos. Preparando diploma.</td><td>¿Para qué?</td></tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <section class="button-errors" aria-labelledby="button-errors-title">
+    <h2 id="button-errors-title">Botones que provocan errores</h2>
+    <div class="button-errors-list">
+     <article class="button-error"><div class="error-action"><span class="error-light station-red" aria-hidden="true"></span><div><h3>Cuestionar el sistema</h3><p>Estación de normalización</p></div></div><div class="error-display"><strong>ERROR 404</strong><p>Pensamiento divergente no contemplado en el procedimiento.</p></div></article>
+     <article class="button-error"><div class="error-action"><span class="error-light station-yellow" aria-hidden="true"></span><div><h3>Equivocarse</h3><p>Estación de procesamiento académico</p></div></div><div class="error-display"><strong>FALLO CRÍTICO DEL SISTEMA</strong><p>Se ha detectado un error humano. Restaurando la eficiencia académica.</p></div></article>
+     <article class="button-error"><div class="error-action"><span class="error-light station-blue" aria-hidden="true"></span><div><h3>Aprender</h3><p>Estación de evaluación</p></div></div><div class="error-display"><strong>ERROR DETECTADO</strong><p>El aprendizaje ha sido interrumpido para proteger los indicadores de calidad.</p></div></article>
+     <article class="button-error"><div class="error-action"><span class="error-light station-green" aria-hidden="true"></span><div><h3>¿Para qué?</h3><p>Estación de certificación</p></div></div><div class="error-display"><strong>ERROR DE PROPÓSITO</strong><p>El sentido de la educación no figura entre los requisitos de graduación.</p></div></article>
+    </div>
+   </section>
+   </div>
+  </div>
+  <section class="machine-endings" aria-label="Dos posibles desenlaces">
+   <article class="machine-ending">
+    <h3>Desenlace A. El éxito del sistema</h3>
+    <p>Si el visitante no presiona los botones, la máquina completa su proceso sin inconvenientes.</p>
+    <p>Se enciende el bombillo verde, suena una melodía de éxito, el muñeco cae de la banda transportadora a un compartimento y se dispensa un diploma.</p>
+    <div class="ending-screen success-screen" role="group" aria-label="Pantalla del desenlace A">
+     <div class="success-heading"><span class="success-check" aria-hidden="true">✓</span><h4>¡NUEVO DIPLOMA!</h4></div>
+     <dl><div><dt>Requisitos cumplidos</dt><dd>100 %</dd></div><div><dt>Aprendizaje verificado</dt><dd>N/A</dd></div><div><dt>Profesionales certificados</dt><dd>+1</dd></div></dl>
+     <p class="screen-footer">Gracias por no interrumpir el proceso.</p>
+    </div>
+   </article>
+   <article class="machine-ending">
+    <h3>Desenlace B. El fracaso del sistema</h3>
+    <p>Si el visitante ha presionado los tres botones anteriores —cuestionar, equivocarse y aprender—, la máquina se detiene al llegar a la certificación.</p>
+    <p>Todos los bombillos comienzan a parpadear, el buzzer emite una alarma y la pantalla muestra una secuencia de mensajes:</p>
+    <div class="ending-screen failure-screen" role="group" aria-label="Pantalla del desenlace B">
+     <h4>FALLO IRRECUPERABLE</h4>
+     <div class="failure-detected"><p>Se ha detectado un estudiante que:</p><ul><li>Cuestiona.</li><li>Se equivoca.</li><li>Aprende.</li></ul></div>
+     <p class="failure-warning">Imposible continuar con la producción en serie.</p>
+     <div class="education-message"><p>LA MÁQUINA HA FALLADO.</p><p>LA EDUCACIÓN HA COMENZADO.</p></div>
+    </div>
+   </article>
+  </section>
+  <section class="machine-sim" aria-labelledby="sim-title">
+   <h2 id="sim-title">Simulación de la máquina</h2>
+   <p>Introduce al estudiante y observa el proceso. Intervén con los botones de cada estación para explorar el otro desenlace. Cada estación espera unos segundos antes de continuar.</p>
+   <div class="sim-housing">
+    <div class="sim-plaque">LA MÁQUINA DE FABRICAR PROFESIONALES <small>MFP-01 · El aprendizaje es opcional</small></div>
+    <div id="sim-oled" class="sim-oled" role="status" aria-live="polite"><strong>SISTEMA ACADÉMICO</strong><span>Esperando estudiante…</span></div>
+    <div class="sim-stations">
+     <div class="sim-station"><i class="sim-lamp" aria-hidden="true"></i><span>Normalización</span></div>
+     <div class="sim-station"><i class="sim-lamp" aria-hidden="true"></i><span>Procesamiento académico</span></div>
+     <div class="sim-station"><i class="sim-lamp" aria-hidden="true"></i><span>Evaluación</span></div>
+     <div class="sim-station"><i class="sim-lamp" aria-hidden="true"></i><span>Certificación</span></div>
+    </div>
+    <div class="sim-track" id="sim-track">
+     <div class="sim-student" id="sim-student" role="img" aria-label="Estudiante"><img src="assets/estudiante-simulacion.png" alt="" draggable="false"></div>
+     <div class="sim-belt" aria-hidden="true"></div>
+     <div id="sim-diploma" class="sim-diploma" hidden>✦<br>DIPLOMA</div>
+    </div>
+    <div class="sim-interventions">
+     <button type="button" data-sim-action="0" disabled><i class="station-red" aria-hidden="true"></i>Cuestionar el sistema</button>
+     <button type="button" data-sim-action="1" disabled><i class="station-yellow" aria-hidden="true"></i>Equivocarse</button>
+     <button type="button" data-sim-action="2" disabled><i class="station-blue" aria-hidden="true"></i>Aprender</button>
+     <button type="button" data-sim-action="3" disabled><i class="station-green" aria-hidden="true"></i>¿Para qué?</button>
+    </div>
+   </div>
+   <div class="sim-controls"><button type="button" id="sim-start">Introducir estudiante e iniciar</button><button type="button" id="sim-pause" disabled>Pausar</button><button type="button" id="sim-reset">Reiniciar</button><label><input id="sim-sound" type="checkbox" checked> Activar sonido</label></div>
+   <p id="sim-hint" class="sim-hint">Pulsa iniciar. Los botones se habilitan cuando el estudiante llega a su estación.</p>
+   <div id="sim-outcome" class="sim-outcome" hidden aria-live="polite"></div>
+  </section>
+  <section class="machine-progress" aria-labelledby="progress-title">
+   <h2 id="progress-title">Avances</h2>
+   <h3>Diseño del circuito electrónico</h3>
+   <p>Para la construcción de <strong>La máquina de fabricar profesionales</strong>, se propone un circuito electrónico basado en un ESP32, un microcontrolador programable encargado de controlar el movimiento de la banda transportadora, las señales luminosas y sonoras, los mensajes de la pantalla OLED y las intervenciones del visitante.</p>
+   <h4>Esquema de conexiones</h4>
+   <div class="progress-visuals">
+   <figure class="circuit-schematic"><a href="assets/esquema.svg" target="_blank" rel="noopener" aria-label="Abrir esquema de conexiones a tamaño completo"><img src="assets/esquema.svg" alt="Esquema de conexiones del circuito electrónico de La máquina de fabricar profesionales, basado en un ESP32"></a><figcaption>Pulsa el esquema para verlo a tamaño completo.</figcaption></figure>
+    <figure class="circuit-schematic progress-sketch"><a href="assets/bosquejo-retroindustrial.png" target="_blank" rel="noopener" aria-label="Ampliar bosquejo de la máquina"><img src="assets/bosquejo-retroindustrial.png" alt="Bosquejo de la máquina de fabricar profesionales con cuatro estaciones, banda transportadora, botones y salida del diploma"></a><figcaption>Bosquejo de la máquina de fabricar profesionales. Pulsa la imagen para ampliarla.</figcaption></figure>
+   </div>
+  </section>
+  <section class="pedagogical-note" aria-labelledby="pedagogical-note-title">
+   <h2 id="pedagogical-note-title">Valor pedagógico de la obra</h2>
+   <div class="pedagogical-note-scroll" role="region" aria-labelledby="pedagogical-note-title" tabindex="0">
+    <p>El valor pedagógico de <em>La máquina de fabricar profesionales</em> radica en su capacidad para transformar una problemática educativa en una experiencia tangible, interactiva y provocadora. En lugar de presentar una crítica mediante un discurso convencional, la obra permite que el visitante experimente las contradicciones de un sistema educativo que corre el riesgo de privilegiar el cumplimiento de requisitos sobre el aprendizaje significativo.</p>
+    <p><strong>La recuperación del sentido de la educación.</strong> La máquina invita a cuestionar qué significa formar a un profesional y hasta qué punto la obtención de un título constituye una evidencia de aprendizaje. El hecho de que un estudiante ingrese a la máquina, atraviese diferentes etapas y termine descartado en un recipiente mientras el sistema celebra la obtención de un nuevo diploma representa simbólicamente la pérdida del protagonismo del ser humano en su propio proceso formativo.</p>
+    <p><strong>El desarrollo del pensamiento crítico y divergente.</strong> La posibilidad de intervenir en el funcionamiento de la máquina convierte al visitante en un participante activo. Los botones permiten cuestionar, equivocarse, aprender y preguntarse por el propósito de la educación. Estas acciones, que deberían ser fundamentales en cualquier experiencia formativa, son interpretadas por la máquina como fallos. Esta contradicción busca generar una ruptura con las concepciones tradicionales y estimular la reflexión sobre aquellas prácticas educativas que hemos normalizado sin detenernos a cuestionar su pertinencia.</p>
+    <p><strong>La resignificación del error como fuente de aprendizaje.</strong> Uno de los elementos centrales de la obra es la inversión del significado del éxito y del fracaso. Cuando la máquina funciona correctamente, cumple su objetivo de certificar al estudiante, pero no garantiza su aprendizaje. Por el contrario, cuando el visitante cuestiona, se equivoca y decide aprender, el sistema experimenta un fallo que interrumpe la producción. De esta manera, el error deja de representar un obstáculo y se convierte en una oportunidad para transformar el proceso educativo. Esta paradoja se sintetiza en el mensaje final: «La máquina ha fallado. La educación ha comenzado».</p>
+    <p><strong>La reflexión sobre el papel de la inteligencia artificial.</strong> La obra no pretende presentar la IA como una amenaza para la educación, sino cuestionar el uso que hacemos de ella y la pertinencia de nuestras prácticas pedagógicas frente a sus posibilidades. Si una inteligencia artificial puede realizar las actividades académicas y otra puede evaluarlas, resulta necesario replantear qué estamos enseñando, cómo estamos evaluando y qué capacidades humanas queremos desarrollar. El desafío no consiste en impedir el uso de estas tecnologías, sino en evitar que sustituyan los procesos cognitivos que buscamos fortalecer.</p>
+    <p><strong>El aprendizaje a través de la experiencia.</strong> La combinación de elementos físicos, tecnológicos, artísticos y narrativos busca generar una experiencia que despierte curiosidad, sorpresa e incluso incomodidad. El visitante no recibe una conclusión predeterminada mediante una explicación, sino que descubre las contradicciones del sistema a través de sus propias decisiones y las consecuencias de estas. La obra puede convertirse así en un recurso pedagógico para propiciar conversaciones entre docentes y estudiantes sobre la evaluación, la autonomía, la creatividad y el propósito de la formación profesional.</p>
+    <p>Finalmente, considero que el mayor aporte pedagógico de esta obra no consiste en ofrecer una solución definitiva a la problemática planteada, sino en provocar preguntas que nos permitan imaginar otras formas de educar. Como docente de ingeniería, me interesa especialmente cuestionar si estamos formando profesionales capaces de comprender, crear, tomar decisiones y transformar su entorno, o si estamos construyendo mecanismos cada vez más eficientes para certificar el cumplimiento de actividades.</p>
+    <p class="pedagogical-note-closing"><strong>La educación no debería ser una máquina que fabrica profesionales, sino una experiencia que transforma seres humanos.</strong></p>
+   </div>
+  </section>
+ </div>
 </main>
 <dialog id="questions-dialog" class="question-burst" aria-labelledby="questions-title" aria-describedby="burst-hint">
  <button type="button" class="close-questions" id="next-question" aria-label="Cerrar esta pregunta y mostrar la siguiente">×</button>
@@ -170,4 +291,5 @@
 <script src="vendor/phaser.min.js"></script><script src="app.js"></script><script src="interviews.js"></script><script src="questions.js"></script><script src="tabs.js"></script>
 <dialog id="analogy-dialog" aria-labelledby="analogy-title"><button type="button" id="close-analogy" aria-label="Cerrar analogía">×</button><p class="analogy-pair" id="analogy-pair"></p><h2 id="analogy-title"></h2><p id="analogy-prose"></p></dialog>
 <script src="collage-data.js"></script><script src="collage.js"></script>
+<script src="machine-sim.js"></script>
 </body></html>
