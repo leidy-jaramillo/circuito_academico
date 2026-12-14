@@ -54,3 +54,7 @@ Incluye pensamiento divergente, tormenta de ideas con video y collage interactiv
 ## Semana 3: ¿Qué construyo?
 
 Propuesta de La máquina de fabricar profesionales, bosquejos, circuito electrónico, estaciones, botones y desenlaces. Incluye una simulación interactiva con sonido activado por defecto y una reflexión pedagógica. La última semana se abre al cargar la página.
+
+## Semana 4: La obra Reflexiva
+
+Presentación de la obra, dos videos verticales integrados desde Google Drive, reflexión pedagógica y declaración final con el manifiesto de pedagogía creativa. Los visores requieren conexión y acceso a los archivos de Drive.
