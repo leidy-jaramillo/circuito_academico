@@ -81,3 +81,347 @@ main.week-notebook{max-width:1320px;margin:28px auto;padding:0;border:1px solid 
 .reflective-work .reflective-image-title{width:min(100%,740px)}.final-work-reflection{max-width:1050px;margin:42px auto 0;padding:34px 38px;background:linear-gradient(130deg,#ece4fa,#e2edf8 55%,#f8e6ee);border:1px solid #c9b5d6;border-radius:20px;box-shadow:0 10px 30px #67416b12;color:#4c385c;font-style:italic;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.9}.final-work-reflection h2{font-size:27px;line-height:1.4;margin:0 0 26px;color:#623d71}.final-work-reflection p{margin:0 0 24px}.final-work-reflection .final-reflection-question{margin-bottom:0;padding:22px;border-left:4px solid #a47ab7;border-radius:0 12px 12px 0;background:#ffffff80;font-size:19px;line-height:1.8}@media(max-width:650px){.final-work-reflection{padding:26px 20px;font-size:16px}.final-work-reflection h2{font-size:24px}.final-work-reflection .final-reflection-question{padding:16px;font-size:18px}}
 
 .creative-manifesto{max-width:1050px;margin:44px auto 0;padding-top:34px;border-top:1px solid #d9b9a5}.manifesto-image{margin:0 0 28px}.manifesto-image img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 10px 26px #563b3220}.manifesto-image a:focus-visible{outline:2px solid #9d643e;outline-offset:5px}.final-declaration{padding:32px 38px;border:1px solid #c8ad82;border-radius:16px;background:linear-gradient(130deg,#fbefd9,#f5e2c6);color:#4e3929;font-family:Georgia,'Times New Roman',serif;font-size:18px;line-height:1.85}.final-declaration h3{font-size:28px;line-height:1.4;margin:0 0 24px;color:#74432c}.final-declaration p{margin:0 0 20px}.final-declaration .declaration-commitment{padding:22px;border-left:4px solid #9e6a40;background:#ffffff70;border-radius:0 10px 10px 0;font-size:21px;line-height:1.7}.final-declaration .declaration-signature{margin:26px 0 0;color:#66442c;font-size:17px;text-align:right}@media(max-width:650px){.final-declaration{padding:26px 20px;font-size:17px}.final-declaration h3{font-size:24px}.final-declaration .declaration-commitment{padding:16px;font-size:19px}}
+
+/* Semana 5: recorrido por las estaciones del proyecto. */
+
+.week-panel.portfolio-week {
+  color-scheme: light;
+  color: #183b3c;
+  background-color: #d3e6e2;
+  background-image: radial-gradient(#315d592c 1px, transparent 1px), linear-gradient(150deg, #b8d4ce, #eef4eb);
+  background-size: 16px 16px, 100% 100%;
+}
+.week-tabs #tab-week-5 { color: #b0d7d0; }
+.week-tabs #tab-week-5[aria-selected="true"] {
+  background: #b8d4ce;
+  border-bottom-color: #b8d4ce;
+  color: #183b3c;
+  box-shadow: none;
+}
+.week-tabs #tab-week-5:focus-visible { outline-color: #376963; }
+.work-route {
+  --brass: #e8bc78;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: clamp(15px, 3vw, 34px);
+  border: 3px double #886647;
+  border-radius: 18px;
+  background: linear-gradient(145deg,#f5e7c9,#ede5d0 48%,#f5ebd9);
+  box-shadow: 0 14px 34px #1d464b29, inset 0 0 0 5px #fcf3de;
+}
+.work-route-console {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(95px, 24%) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(14px, 3vw, 36px);
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(22px, 4vw, 42px);
+  border: 3px double #b88a52;
+  border-radius: 12px;
+  color: #fff0d5;
+  background: radial-gradient(ellipse at 18% 30%, #31585b, #162d31 75%);
+  box-shadow: inset 0 0 0 4px #203b3e, 0 6px 14px #48381e25;
+}
+.work-route-console::before,.work-route-console::after {
+  position: absolute;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border: 1px solid #79583c;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#ffe4a5 42%,#725033 47% 55%,#bd8c55 60%);
+  content: "";
+}
+.work-route-console::before { left: 8px; }
+.work-route-console::after { right: 8px; }
+.work-route-console h2 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1.12;
+  color: #ffdeb0;
+}
+.week-panel .work-route p { text-align: left; line-height: 1.65; }
+.work-route-console p { margin: 0; max-width: 49ch; }
+.work-route-gears {
+  position: relative;
+  width: 100%;
+  max-width: 188px;
+  aspect-ratio: 1.29;
+  justify-self: center;
+  filter: drop-shadow(0 6px 4px #0a191d99);
+}
+.work-route-gear {
+  position: absolute;
+  top: 1%;
+  left: 0;
+  display: block;
+  width: 77%;
+  aspect-ratio: 1;
+  background: conic-gradient(from 30deg,#b27a41,#ffe0a2,#a76b38,#e5ae66,#b27a41);
+  clip-path: polygon(90.0% 50.0%, 99.9% 53.7%, 97.4% 65.9%, 86.9% 65.5%, 84.6% 70.0%, 91.4% 78.1%, 83.1% 87.5%, 74.2% 81.9%, 70.0% 84.6%, 71.8% 95.0%, 59.9% 99.0%, 55.0% 89.7%, 50.0% 90.0%, 46.3% 99.9%, 34.1% 97.4%, 34.5% 86.9%, 30.0% 84.6%, 21.9% 91.4%, 12.5% 83.1%, 18.1% 74.2%, 15.4% 70.0%, 5.0% 71.8%, 1.0% 59.9%, 10.3% 55.0%, 10.0% 50.0%, 0.1% 46.3%, 2.6% 34.1%, 13.1% 34.5%, 15.4% 30.0%, 8.6% 21.9%, 16.9% 12.5%, 25.8% 18.1%, 30.0% 15.4%, 28.2% 5.0%, 40.1% 1.0%, 45.0% 10.3%, 50.0% 10.0%, 53.7% 0.1%, 65.9% 2.6%, 65.5% 13.1%, 70.0% 15.4%, 78.1% 8.6%, 87.5% 16.9%, 81.9% 25.8%, 84.6% 30.0%, 95.0% 28.2%, 99.0% 40.1%, 89.7% 45.0%);
+}
+.work-route-gear + .work-route-gear {
+  top: auto;
+  left: auto;
+  bottom: 0;
+  right: 0;
+  width: 46%;
+  transform: rotate(16deg);
+  background: conic-gradient(from 30deg,#769296,#e5ede3,#576d71,#9fbbbc,#769296);
+}
+.work-route-gear::after {
+  content: "";
+  position: absolute;
+  inset: 22%;
+  border: 1px solid #735632;
+  border-radius: 50%;
+  background: radial-gradient(circle,#183739 0 28%,#f4cd8b 30% 42%,#775431 45% 49%,#cc9a57 52% 68%,#69482a 72%);
+  box-shadow: 0 2px 4px #0007;
+}
+.work-route-stop {
+  --route-accent: #366c65;
+  margin-top: 28px;
+  padding: 0 0 8px 18px;
+  border-left: 4px solid var(--route-accent);
+}
+.work-route-stop:nth-of-type(2) { --route-accent: #725099; }
+.work-route-stop:nth-of-type(3) { --route-accent: #3d6894; }
+.work-route-stop:nth-of-type(4) { --route-accent: #935238; }
+.work-route-stop h3 {
+  margin: 0 0 14px;
+  padding: 10px 14px;
+  border: 1px solid #bf9f6b;
+  border-radius: 6px;
+  color: var(--route-accent);
+  background: linear-gradient(115deg,#fff4dc,#e7ce9d);
+  font-size: 14px;
+}
+.work-route-stop h3 span {
+  display: block;
+  margin-top: 4px;
+  color: #183b3c;
+  font: bold clamp(19px, 2.5vw, 24px) Georgia, serif;
+}
+.work-route-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 205px), 1fr));
+  gap: 12px;
+  align-items: start;
+}
+.work-route-card {
+  border: 1px solid #bea982;
+  border-radius: 9px;
+  background: #fff9e9;
+  box-shadow: 0 3px 0 #bda37a70, 0 7px 14px #3f342710;
+}
+.work-route-card[open] { border-color: var(--route-accent); }
+.work-route-card summary {
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+.work-route-card summary::marker { color: var(--route-accent); }
+.work-route-card summary:hover,.work-route-card[open] summary { background: #f1e1be; }
+.work-route-card p {
+  padding: 0 14px;
+  margin: 12px 0;
+  font-size: 15px;
+}
+.work-route-card a {
+  display: inline-block;
+  margin: 0 14px 14px;
+  color: #245b55;
+  text-underline-offset: 3px;
+  font-weight: 600;
+}
+.work-route-card:has(a[href="#manifiesto-pedagogia-creativa"]) {
+  background: #e9efdc;
+  border-color: #699486;
+}
+.work-route-card :focus-visible { outline: 2px solid #376963; outline-offset: 2px; }
+@media (max-width: 600px) {
+  .work-route-console { grid-template-columns: 1fr; gap: 12px; }
+  .work-route-gears { width: 80px; justify-self: start; }
+  .work-route-stop { padding-left: 10px; }
+}
+
+.final-evidence {
+  max-width: 480px;
+  margin: 24px auto 28px;
+  padding: clamp(14px, 2.5vw, 22px);
+  border: 1px solid #b89760;
+  border-radius: 12px;
+  background: #fff6e2;
+  box-shadow: 0 5px 16px #48381e20;
+  text-align: center;
+}
+.final-evidence h2 {
+  margin: 0 0 14px;
+  font: bold clamp(20px, 3vw, 25px) Georgia, serif;
+}
+.evidence-slide { margin: 0; }
+.evidence-slide a {
+  display: block;
+  overflow: hidden;
+  border: 3px double #b88a52;
+  border-radius: 8px;
+  background: #172d30;
+}
+.evidence-slide img {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 47vh, 280px);
+  object-fit: contain;
+}
+.evidence-slide figcaption {
+  min-height: 3em;
+  padding: 8px 4px 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.evidence-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(6px, 2vw, 16px);
+  margin-top: 12px;
+  font-size: 14px;
+}
+.evidence-controls button { color: #fff0d5; background: #203c3f; border-color: #9e7744; }
+.evidence-controls button:hover { background: #33595a; }
+.final-evidence :focus-visible { outline: 2px solid #376963; outline-offset: 3px; }
+
+.work-route .feedback-stop { --route-accent: #80552f; }
+.feedback-stop > h3 { font: bold 23px Georgia, serif; color: #52341f; }
+.feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.feedback-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #bea982;
+  border-radius: 10px;
+  background: #fff9e9;
+}
+.feedback-card h4 { margin: 0 0 12px; font-size: 17px; }
+.feedback-card figure { margin: 0; }
+.feedback-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #cbb798;
+  border-radius: 6px;
+}
+.feedback-card p { margin: 14px 0 0; }
+@media (max-width: 750px) {
+  .feedback-grid { grid-template-columns: 1fr; }
+}
+
+/* Colores del recorrido de Semana 5. */
+.work-route-stop {
+  --route-block: #e1f0e8;
+  --route-border: #a2c1b3;
+  --route-heading: #c9e4d7;
+  padding: clamp(12px, 2.4vw, 22px);
+  border: 1px solid var(--route-border);
+  border-left: 4px solid var(--route-accent);
+  border-radius: 12px;
+  background: var(--route-block);
+}
+.work-route-stop:nth-of-type(3) {
+  --route-block: #eee5f6;
+  --route-border: #c8b1de;
+  --route-heading: #e2d3ef;
+  --route-accent: #725099;
+}
+.work-route-stop:nth-of-type(4) {
+  --route-block: #e3edf8;
+  --route-border: #b2c9e1;
+  --route-heading: #cbdef2;
+  --route-accent: #3d6894;
+}
+.work-route-stop:nth-of-type(5) {
+  --route-block: #f8e7dc;
+  --route-border: #dfbaa4;
+  --route-heading: #f2d7c7;
+  --route-accent: #935238;
+}
+.work-route-stop.feedback-stop {
+  --route-block: #f8eedb;
+  --route-border: #d4b988;
+  --route-heading: #edd7ac;
+}
+.work-route-stop h3 {
+  background: var(--route-heading);
+  border-color: var(--route-border);
+}
+.work-route-stop:has(#route-week-1) { --route-accent: #366c65; }
+
+/* Pestañas para los bloques del recorrido. */
+.work-route-stop[aria-labelledby^="route-week-"] {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.work-route-stop[aria-labelledby^="route-week-"] > h3 {
+  position: relative;
+  z-index: 1;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 -1px;
+  padding: 11px clamp(12px, 2.4vw, 23px);
+  border-top: 3px solid var(--route-accent);
+  border-bottom-color: transparent;
+  border-radius: 12px 12px 0 0;
+  background: var(--route-heading);
+  box-shadow: 3px -3px 9px #372e2011;
+}
+.work-route-stop[aria-labelledby^="route-week-"] .work-route-cards {
+  padding: clamp(12px, 2.4vw, 22px);
+  border: 1px solid var(--route-border);
+  border-radius: 0 13px 13px 13px;
+  background-color: var(--route-block);
+  box-shadow: 0 5px 14px #372e2012;
+}
+
+.work-route .work-closing {
+  --route-accent: #366c65;
+  --route-block: #e1f0e8;
+  --route-border: #a2c1b3;
+  --route-heading: #c9e4d7;
+}
+.work-closing > h3 { color: #183b3c; font: bold 23px Georgia, serif; }
+.work-closing-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  align-items: start;
+  gap: 24px;
+}
+.work-closing-layout p { margin: 0 0 16px; }
+.work-closing-layout .work-closing-message {
+  margin-bottom: 0;
+  border-left: 3px solid var(--route-accent);
+  border-radius: 0 8px 8px 0;
+  background: #f5fbf7;
+  padding: 12px 16px;
+}
+.work-closing-video { margin: 0; }
+.work-closing-video video {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  background: #172d30;
+  border-radius: 10px;
+}
+.work-closing-video figcaption { margin-top: 8px; text-align: center; font-size: 14px; }
+@media (max-width: 750px) {
+  .work-closing-layout { grid-template-columns: 1fr; }
+}

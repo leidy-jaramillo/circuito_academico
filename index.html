@@ -7,12 +7,13 @@
   <button type="button" role="tab" id="tab-week-1" aria-controls="week-1" aria-selected="false" tabindex="-1">Semana 1: El Desafío y el Entorno</button>
   <button type="button" role="tab" id="tab-week-2" aria-controls="week-2" aria-selected="false" tabindex="-1">Semana 2: Ideas múltiples</button>
   <button type="button" role="tab" id="tab-week-3" aria-controls="week-3" aria-selected="false" tabindex="-1">Semana 3: ¿Qué construyo?</button>
-  <button type="button" role="tab" id="tab-week-4" aria-controls="week-4" aria-selected="true" tabindex="0">Semana 4: La obra Reflexiva</button>
+  <button type="button" role="tab" id="tab-week-4" aria-controls="week-4" aria-selected="false" tabindex="-1">Semana 4: La obra Reflexiva</button>
+  <button type="button" role="tab" id="tab-week-5" aria-controls="week-5" aria-selected="true" tabindex="0">Semana 5: La obra</button>
  </nav>
  <div id="week-1" class="week-panel" role="tabpanel" aria-labelledby="tab-week-1" hidden>
  <header><a class="brand course-brand" href="./"><span>Asignatura: Educación y pensamiento II (2026-2) MEMTIC GR2<br><small style="display:inline-block">Presentado por Leidy Johanna Jaramillo Caicedo</small></span></a><span class="edition">CORTO INTERACTIVO <b>01</b></span></header>
  <section class="intro"><div><p class="eyebrow">UNA HISTORIA SOBRE EDUCACIÓN E INTELIGENCIA ARTIFICIAL</p><h1>EL CIRCUITO DEL<br><span>CUMPLIMIENTO ACADÉMICO</span></h1></div><p class="summary">¿Estamos formando ingenieros o certificando el cumplimiento de actividades?</p></section>
- <section class="player" aria-label="Corto animado">
+ <section id="corto-academico" class="player" aria-label="Corto animado">
   <div class="stage-top"><span><i></i> <span id="status">LISTO PARA COMENZAR</span></span><span id="counter">ESCENA 01 / 06</span></div>
   <div id="game" role="img" aria-label="Escenario animado con un profesor, un estudiante y una plataforma académica"></div>
   <div class="caption" aria-live="polite"><span id="speaker">NARRADOR</span><p id="caption">Todo comienza con una actividad. Pulsa reproducir para seguir su recorrido.</p></div>
@@ -68,7 +69,7 @@
  </section>
  </div>
  <div id="week-2" class="week-panel creative-week" role="tabpanel" aria-labelledby="tab-week-2" tabindex="0" hidden>
-  <section class="divergent-intro" style="max-width:1120px;margin:0 auto 28px;text-align:left;color:#30264a">
+  <section id="divergent-intro" class="divergent-intro" style="max-width:1120px;margin:0 auto 28px;text-align:left;color:#30264a">
    <h3 style="font-size:24px;line-height:1.4;margin:0 0 18px">1. Exploración del pensamiento divergente a partir de Edward de Bono</h3>
    <p style="font-size:16px;line-height:1.8;margin:0 0 16px"><strong>Actividad:</strong> Estudio del capítulo 4, <em>El pensamiento lateral: su naturaleza fundamental</em>, del libro <em>El pensamiento lateral</em>, de Edward de Bono.</p>
    <p style="font-size:16px;line-height:1.8;margin:0">A partir de esta lectura, identifico características del pensamiento divergente y reflexiono sobre cómo puedo estimularlas en mi práctica docente. El ejercicio me invita a cuestionar supuestos que habitualmente aceptamos en educación, explorar alternativas sin juzgarlas de inmediato y considerar perspectivas distintas frente a una misma situación.</p>
@@ -206,7 +207,7 @@
    </section>
    </div>
   </div>
-  <section class="machine-endings" aria-label="Dos posibles desenlaces">
+  <section id="desenlaces-maquina" class="machine-endings" aria-label="Dos posibles desenlaces">
    <article class="machine-ending">
     <h3>Desenlace A. El éxito del sistema</h3>
     <p>Si el visitante no presiona los botones, la máquina completa su proceso sin inconvenientes.</p>
@@ -281,7 +282,7 @@
    </div>
   </section>
  </div>
- <div id="week-4" class="week-panel reflective-week" role="tabpanel" aria-labelledby="tab-week-4" tabindex="0">
+ <div id="week-4" class="week-panel reflective-week" role="tabpanel" aria-labelledby="tab-week-4" tabindex="0" hidden>
   <article class="reflective-work" aria-labelledby="reflective-title">
    <h3 id="reflective-title" class="reflective-image-title"><img src="assets/titulo-maquina-profesionales.png" alt="La máquina de fabricar profesionales"></h3>
    <p>Bienvenidos a un sistema educativo diseñado para optimizar la producción de profesionales. Nuestra máquina cuenta con cuatro estaciones especializadas que garantizan el cumplimiento de los requisitos académicos y administrativos necesarios para la obtención de un título universitario.</p>
@@ -321,7 +322,7 @@
    <p>También representa una reflexión sobre mi propia responsabilidad. Como docente, diseñadora de experiencias de aprendizaje y directora de programa, hago parte del sistema que estoy cuestionando. Por ello, construir esta máquina implicó reconocer que algunas de sus piezas también pueden estar presentes en mis propias prácticas educativas.</p>
    <p class="final-reflection-question"><strong>Esta obra me deja una pregunta que considero necesario llevar conmigo a cada espacio de formación que diseñe. ¿Estoy creando oportunidades para que mis estudiantes aprendan o estoy perfeccionando una máquina para que cumplan?</strong></p>
   </section>
-  <section class="creative-manifesto" aria-labelledby="declaration-title">
+  <section id="manifiesto-pedagogia-creativa" class="creative-manifesto" aria-labelledby="declaration-title">
    <figure class="manifesto-image"><a href="assets/manifiesto-pedagogia-creativa.png" target="_blank" rel="noopener" aria-label="Ampliar el Manifiesto de la pedagogía creativa"><img src="assets/manifiesto-pedagogia-creativa.png" alt="Manifiesto de la pedagogía creativa: romper el molde, aprender del error y recuperar el control. Aceptaré múltiples soluciones, daré tiempo para probar y corregir y usaré la IA sin delegar el juicio." loading="lazy"></a></figure>
    <div class="final-declaration">
     <h3 id="declaration-title">Declaración final</h3>
@@ -333,6 +334,197 @@
     <p class="declaration-signature"><em>Leidy Johanna Jaramillo Caicedo<br>Docente de Ingeniería de Sistemas</em></p>
    </div>
   </section>
+ </div>
+ <div id="week-5" class="week-panel portfolio-week" role="tabpanel" aria-labelledby="tab-week-5" tabindex="0">
+  <div class="work-route">
+   <header class="work-route-console">
+    <div class="work-route-gears" aria-hidden="true"><span class="work-route-gear"></span><span class="work-route-gear"></span></div>
+    <div>
+     <h2>La obra, paso a paso</h2>
+     <p>Abre una tarjeta para leer qué hice en cada estación y seguir al lugar donde desarrollé ese paso.</p>
+    </div>
+   </header>
+   <section class="final-evidence" aria-labelledby="final-evidence-title">
+    <h2 id="final-evidence-title">Evidencias del proceso final</h2>
+    <div id="evidence-photos">
+     <figure class="evidence-slide">
+      <a href="assets/evidencias/proceso-final-01.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 1: Vista lateral del prototipo con la figura en la banda"><img src="assets/evidencias/proceso-final-01.jpeg" alt="Vista lateral del prototipo con la figura en la banda" loading="lazy" decoding="async"></a>
+      <figcaption>Vista lateral del prototipo con la figura en la banda</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-02.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 2: Figura del estudiante en la entrada de la máquina"><img src="assets/evidencias/proceso-final-02.jpeg" alt="Figura del estudiante en la entrada de la máquina" loading="lazy" decoding="async"></a>
+      <figcaption>Figura del estudiante en la entrada de la máquina</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-03.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 3: Vista frontal con las cuatro estaciones y los botones"><img src="assets/evidencias/proceso-final-03.jpeg" alt="Vista frontal con las cuatro estaciones y los botones" loading="lazy" decoding="async"></a>
+      <figcaption>Vista frontal con las cuatro estaciones y los botones</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-04.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 4: Pantalla OLED con el mensaje «¡Nuevo diploma!»"><img src="assets/evidencias/proceso-final-04.jpeg" alt="Pantalla OLED con el mensaje «¡Nuevo diploma!»" loading="lazy" decoding="async"></a>
+      <figcaption>Pantalla OLED con el mensaje «¡Nuevo diploma!»</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-05.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 5: Luz verde encendida durante la verificación de requisitos"><img src="assets/evidencias/proceso-final-05.jpeg" alt="Luz verde encendida durante la verificación de requisitos" loading="lazy" decoding="async"></a>
+      <figcaption>Luz verde encendida durante la verificación de requisitos</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-06.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 6: Prototipo en funcionamiento durante la estación de evaluación"><img src="assets/evidencias/proceso-final-06.jpeg" alt="Prototipo en funcionamiento durante la estación de evaluación" loading="lazy" decoding="async"></a>
+      <figcaption>Prototipo en funcionamiento durante la estación de evaluación</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-07.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 7: Vista posterior del prototipo y su cableado"><img src="assets/evidencias/proceso-final-07.jpeg" alt="Vista posterior del prototipo y su cableado" loading="lazy" decoding="async"></a>
+      <figcaption>Vista posterior del prototipo y su cableado</figcaption>
+     </figure>
+     <figure class="evidence-slide" hidden>
+      <a href="assets/evidencias/proceso-final-08.jpeg" target="_blank" rel="noopener" aria-label="Ampliar foto 8: Presentación de la obra en una exposición virtual"><img src="assets/evidencias/proceso-final-08.jpeg" alt="Presentación de la obra en una exposición virtual" loading="lazy" decoding="async"></a>
+      <figcaption>Presentación de la obra en una exposición virtual</figcaption>
+     </figure>
+    </div>
+    <div class="evidence-controls" role="group" aria-label="Navegación de fotos">
+     <button type="button" data-evidence-step="-1" aria-controls="evidence-photos">Anterior</button>
+     <span class="evidence-count" role="status" aria-atomic="true">1 de 8</span>
+     <button type="button" data-evidence-step="1" aria-controls="evidence-photos">Siguiente</button>
+    </div>
+   </section>
+   <section class="work-route-stop" aria-labelledby="route-week-1">
+    <h3 id="route-week-1">Semana 1<span>El desafío y el entorno</span></h3>
+    <div class="work-route-cards">
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🎬</span> Corto animado</summary>
+      <p>El corto sigue una actividad desde su diseño con IA hasta el registro de la nota. Plantea qué aprendió el estudiante cuando casi todo el proceso puede automatizarse.</p>
+      <a href="#corto-academico" aria-label="Ir a esta estación: Corto animado">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">❓</span> La ingeniería del sinsentido</summary>
+      <p>Formulé el desafío a partir de la distancia entre cumplir una actividad y construir un aprendizaje significativo en Ingeniería de Sistemas.</p>
+      <a href="#reflection-title" aria-label="Ir a esta estación: La ingeniería del sinsentido">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🎙️</span> Zafari de observación</summary>
+      <p>Entrevisté a tres profesionales para ampliar la mirada sobre el sentido de la formación universitaria, lo que se enseña y lo que se evalúa.</p>
+      <a href="#interviews-title" aria-label="Ir a esta estación: Zafari de observación">Ir a esta estación</a>
+     </details>
+    </div>
+   </section>
+   <section class="work-route-stop" aria-labelledby="route-week-2">
+    <h3 id="route-week-2">Semana 2<span>Ideas múltiples</span></h3>
+    <div class="work-route-cards">
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">💡</span> Pensamiento divergente</summary>
+      <p>A partir de Edward de Bono, exploré seis formas de estimular el pensamiento divergente y propuse una acción docente para cada una.</p>
+      <a href="#divergent-intro" aria-label="Ir a esta estación: Pensamiento divergente">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🌩️</span> Tormenta de ideas extrema</summary>
+      <p>Con dos colegas imaginé qué podría pasar si un robot reemplazara al docente. Suspendimos el juicio y registramos las ideas que surgieron de la conversación.</p>
+      <a href="#brainstorm-title" aria-label="Ir a esta estación: Tormenta de ideas extrema">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🧲</span> Ideas que recupero</summary>
+      <p>Seleccioné tres provocaciones para el desafío: la universidad al revés, la ingeniería de la ignorancia y el derecho a equivocarse.</p>
+      <a href="#recovered-title" aria-label="Ir a esta estación: Ideas que recupero">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🧩</span> Collage de analogías forzadas</summary>
+      <p>Conecté ocho imágenes para explorar relaciones inesperadas entre el pensamiento, la IA, las instituciones educativas y los títulos académicos.</p>
+      <a href="#collage-title" aria-label="Ir a esta estación: Collage de analogías forzadas">Ir a esta estación</a>
+     </details>
+    </div>
+   </section>
+   <section class="work-route-stop" aria-labelledby="route-week-3">
+    <h3 id="route-week-3">Semana 3<span>¿Qué construyo?</span></h3>
+    <div class="work-route-cards">
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">✏️</span> Bosquejo de la máquina</summary>
+      <p>Diseñé una obra retroindustrial que presenta la formación universitaria como una línea de producción, desde la entrada del estudiante hasta la entrega del diploma.</p>
+      <a href="#machine-title" aria-label="Ir a esta estación: Bosquejo de la máquina">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">⚙️</span> Estaciones de procesamiento</summary>
+      <p>Definí cuatro estaciones: normalización, procesamiento académico, evaluación y certificación. Cada una tiene un mensaje de pantalla y una forma de intervenir.</p>
+      <a href="#stations-title" aria-label="Ir a esta estación: Estaciones de procesamiento">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🚨</span> Botones que provocan errores</summary>
+      <p>Definí cómo responde la máquina cuando el visitante cuestiona, se equivoca, aprende o pregunta por el propósito del proceso.</p>
+      <a href="#button-errors-title" aria-label="Ir a esta estación: Botones que provocan errores">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🔀</span> Dos posibles desenlaces</summary>
+      <p>Contrasté el éxito administrativo que produce un diploma con el fallo que detiene la máquina cuando el estudiante cuestiona, se equivoca y decide aprender.</p>
+      <a href="#desenlaces-maquina" aria-label="Ir a esta estación: Dos posibles desenlaces">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🎮</span> Simulación interactiva</summary>
+      <p>Construí una simulación en la que se puede seguir el recorrido del estudiante e intervenir en las estaciones para explorar las consecuencias de cada decisión.</p>
+      <a href="#sim-title" aria-label="Ir a esta estación: Simulación interactiva">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🔌</span> Diseño del circuito electrónico</summary>
+      <p>Planteé el control de la banda, las luces, el sonido, la pantalla y los pulsadores con un ESP32. Reuní el esquema de conexiones y el bosquejo físico.</p>
+      <a href="#progress-title" aria-label="Ir a esta estación: Diseño del circuito electrónico">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🎓</span> Valor pedagógico de la obra</summary>
+      <p>Expliqué cómo la máquina permite discutir el sentido de la educación, el valor del error y el papel de la IA a partir de una experiencia interactiva.</p>
+      <a href="#pedagogical-note-title" aria-label="Ir a esta estación: Valor pedagógico de la obra">Ir a esta estación</a>
+     </details>
+    </div>
+   </section>
+   <section class="work-route-stop" aria-labelledby="route-week-4">
+    <h3 id="route-week-4">Semana 4<span>La obra Reflexiva</span></h3>
+    <div class="work-route-cards">
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🟢</span> Video 1. Operación normal</summary>
+      <p>Registré el recorrido en el que la máquina cumple los requisitos y entrega un diploma. La pregunta que queda es cuándo ocurrió el aprendizaje.</p>
+      <a href="#normal-video-title" aria-label="Ir a esta estación: Video 1. Operación normal">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🔴</span> Video 2. Fallo crítico</summary>
+      <p>Mostré cómo se interrumpe el proceso cuando el estudiante interviene. El fallo deja abierta la pregunta por el lugar que tienen el error y el pensamiento crítico.</p>
+      <a href="#interrupted-video-title" aria-label="Ir a esta estación: Video 2. Fallo crítico">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">🪞</span> Reflexión pedagógica</summary>
+      <p>Volví sobre mis propias prácticas como docente y directora de programa para preguntarme si estoy creando oportunidades de aprendizaje o perfeccionando mecanismos de cumplimiento.</p>
+      <a href="#final-reflection-title" aria-label="Ir a esta estación: Reflexión pedagógica">Ir a esta estación</a>
+     </details>
+     <details class="work-route-card">
+      <summary><span aria-hidden="true">📜</span> Manifiesto de la pedagogía creativa</summary>
+      <p>Cerré el recorrido con tres compromisos: aceptar múltiples soluciones, dar tiempo para probar y corregir y usar la IA sin delegar el juicio.</p>
+      <a href="#manifiesto-pedagogia-creativa" aria-label="Ver el manifiesto: Manifiesto de la pedagogía creativa">Ver el manifiesto</a>
+     </details>
+    </div>
+   </section>
+   <section class="work-route-stop feedback-stop" aria-labelledby="feedback-title">
+    <h3 id="feedback-title">🗣️ Estación de feedback</h3>
+    <div class="feedback-grid">
+     <article class="feedback-card">
+      <h4>Feedback de una compañera estudiante</h4>
+      <figure><a href="assets/evidencias/feedback-estudiante.png" target="_blank" rel="noopener" aria-label="Ampliar captura del feedback de la compañera estudiante"><img src="assets/evidencias/feedback-estudiante.png" alt="La compañera destaca el fallo de la máquina cuando el estudiante quiere aprender y sugiere cerrar con una pregunta." loading="lazy"></a></figure>
+      <p><strong>Cómo se recoge en la obra.</strong> La pregunta que mi compañera destacó quedó como cierre de la reflexión en Semana 4: <em>¿Estoy creando oportunidades para que mis estudiantes aprendan o estoy perfeccionando una máquina para que cumplan?</em></p>
+     </article>
+     <article class="feedback-card">
+      <h4>Feedback de un colega docente</h4>
+      <figure><a href="assets/evidencias/feedback-colega.png" target="_blank" rel="noopener" aria-label="Ampliar captura del feedback del colega docente"><img src="assets/evidencias/feedback-colega.png" alt="El colega pregunta qué apoyo recibe el estudiante y menciona a los docentes que orientan y acompañan." loading="lazy"></a></figure>
+      <p><strong>Reflexión a partir del comentario.</strong> Si la máquina se detiene, queda abierta la pregunta de quién acompaña al estudiante. En mi práctica docente, esto puede traducirse en abrir espacios de tutoría para conversar sobre lo que salió mal y dar tiempo para intentar otras soluciones.</p>
+     </article>
+    </div>
+   </section>
+   <section class="work-route-stop work-closing" aria-labelledby="work-closing-title">
+    <h3 id="work-closing-title">Reflexión final</h3>
+    <div class="work-closing-layout">
+     <div>
+      <p>Aunque <em>La máquina de fabricar profesionales</em> representa una visión crítica de la educación, considero que el sistema aún no está del todo fracturado. Cada vez que un estudiante cuestiona, se equivoca, descubre o decide aprender por iniciativa propia, se abre una posibilidad de transformación.</p>
+      <p>Quizás la esperanza de la educación habita precisamente en aquello que la máquina reconoce como un error. Mientras existan docentes dispuestos a desafiar sus propias prácticas y estudiantes capaces de preguntarse por el sentido de lo que aprenden, todavía será posible recuperar la esencia humana de educar.</p>
+      <p class="work-closing-message"><strong>Tal vez, para transformar la educación, tengamos que aprender a provocar más errores en la máquina.</strong></p>
+     </div>
+     <figure class="work-closing-video">
+      <video controls playsinline preload="metadata" aria-label="Diplomas"><source src="assets/video/diplomas.mp4" type="video/mp4"><a href="assets/video/diplomas.mp4">Abrir el video Diplomas</a></video>
+     </figure>
+    </div>
+   </section>
+  </div>
  </div>
 </main>
 <dialog id="questions-dialog" class="question-burst" aria-labelledby="questions-title" aria-describedby="burst-hint">
